@@ -1,0 +1,21 @@
+SELECT * FROM customers ORDER BY user_id ASC;
+
+--Rename the username column to full_name
+ALTER TABLE users
+RENAME COLUMN username TO Full_Name;
+
+--To change age data type INT to SMALLINT
+ALTER TABLE users
+ALTER COLUMN age TYPE SMALLINT;
+
+--ADD NOT NULL CONSTRAINT TO CUTY COLUMN
+ALTER TABLE users
+ALTER COLUMN city SET NOT NULL;
+
+--ADDING CHECK() CONSTRAIN TO THE AGE COLUMN
+ALTER TABLE users
+ADD CONSTRAINT age CHECK(age>=18);
+
+--CHANGING TABLE NAME
+ALTER TABLE users 
+RENAME TO customers;
