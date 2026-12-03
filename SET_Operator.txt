@@ -1,0 +1,22 @@
+SELECT * FROM employees2;
+--FIND EMPLOYEE WHERE EMAIL COLUMN IS NULL(if applicable)
+
+SELECT * FROM employees2
+WHERE salary IS NULL;
+
+--List employees sorted by salary in DESCENDING order
+SELECT * FROM employees2
+ORDER BY salary DESC;
+
+--Retrive the top 5 heghest-paid employees
+SELECT * FROM employees2
+ORDER BY salary DESC
+LIMIT 5;
+-- Retrive list of Unique department
+SELECT DISTINCT department
+FROM employees2;
+
+SELECT COUNT(DISTINCT department) AS dep_unique_count
+FROM employees2;
+
+
