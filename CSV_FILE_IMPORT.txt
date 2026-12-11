@@ -1,0 +1,21 @@
+CREATE TABLE employees2(
+employee_id	SERIAL	PRIMARY KEY,
+first_name	VARCHAR(50)	NOT NULL,
+last_name	VARCHAR(50)	NOT NULL,
+department	VARCHAR(50),	
+salary	NUMERIC(10,2),	
+joining_date DATE,	
+age	INT	
+);
+
+COPY employees2
+FROM 'C:\\sql\\employee_data.csv'
+DELIMITER ','
+CSV HEADER;
+
+SELECT * FROM EMPLOYEES2;
+
+SELECT *
+FROM employees2
+WHERE age < 25
+ORDER BY salary DESC;
